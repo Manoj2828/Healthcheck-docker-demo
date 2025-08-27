@@ -11,7 +11,7 @@ COPY server.js .
 RUN apk add --no-cache curl && npm install express
 
 # Expose port
-EXPOSE 8080
+EXPOSE 3000
 
 # Add healthcheck
 HEALTHCHECK CMD curl --fail http://localhost:8080/health || exit 1
